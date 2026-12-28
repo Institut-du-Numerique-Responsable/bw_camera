@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇬🇧 [English version](README.en.md)
+
 # BW Camera
 
 [![License: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](#licence)
