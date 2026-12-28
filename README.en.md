@@ -235,13 +235,12 @@ make clean && make
 In `start_bw_camera.sh`:
 
 ```bash
-DEV_SRC="/dev/video1"    # physical camera
-DEV_DST="/dev/video21"   # virtual camera
+DEV_SRC="/dev/video0"    # physical camera
+DEV_DST="/dev/video20"   # virtual camera
 ```
 
-The device paths are hard-coded in `bw_camera.c`
-(`/dev/video0` and `/dev/video20`): changing them requires editing the source
-and recompiling.
+`install.sh` and `bw_camera.c` also hard-code these paths. To change them,
+edit all three files, then recompile.
 
 ## Permanent deployment (systemd)
 
