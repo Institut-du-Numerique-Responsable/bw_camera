@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
+🇬🇧 [English version](README.en.md)
+
 # BW Camera
 
 [![License: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](#licence)
@@ -226,13 +235,12 @@ make clean && make
 Dans `start_bw_camera.sh` :
 
 ```bash
-DEV_SRC="/dev/video1"    # caméra physique
-DEV_DST="/dev/video21"   # caméra virtuelle
+DEV_SRC="/dev/video0"    # caméra physique
+DEV_DST="/dev/video20"   # caméra virtuelle
 ```
 
-Les chemins des périphériques sont en dur dans `bw_camera.c`
-(`/dev/video0` et `/dev/video20`) : les modifier nécessite d'éditer le source
-et de recompiler.
+`install.sh` et `bw_camera.c` contiennent aussi ces chemins en dur. Pour en
+changer, modifiez les trois fichiers, puis recompilez.
 
 ## Déploiement permanent (systemd)
 
